@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "appId": "cpc-branch-planning",
+  "version": "0.0.0",
+  "releaseTag": "",
+  "assetName": "",
+  "sha256": "",
+  "mandatory": false,
+  "notes": "CN channel initialized. No production update is published yet."
+}
